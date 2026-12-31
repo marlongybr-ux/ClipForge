@@ -1,6 +1,9 @@
 {
-  "name": "ClipForge",
+  "name": "ClipForge AI Video Clipper",
   "short_name": "ClipForge",
   "start_url": "/",
-  "display": "standalone"
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "icons": []
 }
